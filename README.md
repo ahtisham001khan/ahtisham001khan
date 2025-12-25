@@ -1,16 +1,16 @@
-## Hi there 👋
+## 👋 Hi, I'm Ahtisham
 
-<!--
-**ahtisham001khan/ahtisham001khan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Full-Stack Web Developer with experience in building responsive, high-performance, and conversion-focused web applications.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- Frontend: HTML5, CSS3, JavaScript, React.js, Bootstrap, Tailwind CSS, jQuery
+- Backend: PHP, MySQL
+- Tools: Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I Do
+- Full-stack website development
+- Responsive UI & UX
+- Backend systems (auth, forms, dashboards)
+- Checkout & payment integration
+
+📩 Open to freelance and remote opportunities
